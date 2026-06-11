@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bellimond — Build Bold. Grow Global. Premium business growth partner helping entrepreneurs, startups, and SMEs build powerful brands and scale revenue through strategy, creativity, and digital execution.">
+<meta name="keywords" content="business growth, digital marketing, branding, strategy, SME, entrepreneurship, Nigeria">
+<meta name="author" content="Bellimond">
+<meta property="og:title" content="Bellimond — Build Bold. Grow Global.">
+<meta property="og:description" content="Premium business growth partner for entrepreneurs and SMEs. 500+ clients, 340% average revenue growth.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bellimond — Build Bold. Grow Global.">
+<meta name="twitter:description" content="Premium business growth partner for entrepreneurs and SMEs.">
+<title>Bellimond — Build Bold. Grow Global.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --primary:#00D9FF;
+  --primary-light:#33E5FF;
+  --primary-dark:#00A8CC;
+  --secondary:#0066FF;
+  --ink:#0A0A0F;
+  --ink2:#0D1B2A;
+  --ink3:#132F4C;
+  --surface:#1A2F45;
+  --surface2:#243A52;
+  --muted:#6B7A8F;
+  --muted2:#8B9AAF;
+  --white:#F8F7F2;
+  --accent:#FF006E;
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'DM Sans',-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--ink);color:var(--white);font-family:var(--font-body);font-size:16px;line-height:1.7;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;padding:1.2rem 4rem;display:flex;align-items:center;justify-content:space-between;background:rgba(10,10,15,0.95);backdrop-filter:blur(18px);border-bottom:1px solid rgba(0,217,255,0.12);box-shadow:0 4px 30px rgba(0,217,255,0.05)}
+.logo{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--primary);letter-spacing:0.02em;transition:all 0.3s ease}
+.logo:hover{text-shadow:0 0 20px rgba(0,217,255,0.4)}
+.logo span{color:var(--white)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--muted2);text-decoration:none;font-size:0.88rem;font-weight:400;letter-spacing:0.04em;text-transform:uppercase;transition:all 0.3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:var(--primary);transition:width 0.3s}
+.nav-links a:hover{color:var(--primary)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{background:var(--primary);color:var(--ink);padding:0.55rem 1.4rem;border-radius:3px;font-size:0.82rem;font-weight:500;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.3s;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(0,217,255,0.2)}
+.nav-cta:hover{background:var(--primary-light);transform:translateY(-2px);box-shadow:0 6px 25px rgba(0,217,255,0.3)}
+.mobile-menu-toggle{display:none;background:none;border:none;color:var(--white);font-size:1.5rem;cursor:pointer}
+
+/* HERO */
+.hero{position:relative;height:100vh;min-height:700px;display:flex;align-items:center;overflow:hidden}
+#shaderCanvas{position:absolute;inset:0;width:100%;height:100%;opacity:0.55}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,10,15,0.82) 0%,rgba(10,10,15,0.45) 60%,rgba(10,10,15,0.7) 100%)}
+.hero-content{position:relative;z-index:2;max-width:760px;padding:0 4rem;animation:fadeInUp 0.8s ease}
+.hero-eyebrow{font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--primary);margin-bottom:1.2rem;display:flex;align-items:center;gap:0.8rem}
+.hero-eyebrow::before{content:'';display:inline-block;width:32px;height:1px;background:var(--primary)}
+.hero h1{font-family:var(--font-display);font-size:4.2rem;line-height:1.08;font-weight:900;color:var(--white);margin-bottom:1.4rem}
+.hero h1 em{color:var(--primary);font-style:italic}
+.hero p{font-size:1.15rem;color:rgba(248,247,242,0.75);max-width:560px;margin-bottom:2.4rem;font-weight:300;line-height:1.8}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--primary);color:var(--ink);padding:0.85rem 2.2rem;border-radius:3px;font-size:0.88rem;font-weight:500;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.3s;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(0,217,255,0.2)}
+.btn-primary:hover{background:var(--primary-light);transform:translateY(-2px);box-shadow:0 6px 25px rgba(0,217,255,0.3)}
+.btn-outline{background:transparent;color:var(--white);padding:0.85rem 2.2rem;border-radius:3px;font-size:0.88rem;font-weight:400;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;border:1px solid rgba(248,247,242,0.3);transition:all 0.3s;cursor:pointer}
+.btn-outline:hover{border-color:var(--primary);color:var(--primary);background:rgba(0,217,255,0.05)}
+.hero-trust{position:relative;z-index:2;margin-top:auto;padding:2rem 4rem 2.5rem;display:flex;align-items:center;gap:2.5rem;border-top:1px solid rgba(0,217,255,0.1)}
+.trust-item{display:flex;flex-direction:column;align-items:center;transition:all 0.3s}
+.trust-item:hover{transform:translateY(-5px)}
+.trust-num{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--primary)}
+.trust-label{font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted2)}
+
+/* SECTIONS */
+section{padding:6rem 4rem}
+.section-label{font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--primary);margin-bottom:1rem;display:flex;align-items:center;gap:0.7rem}
+.section-label::before{content:'';display:inline-block;width:24px;height:1px;background:var(--primary)}
+h2.section-title{font-family:var(--font-display);font-size:2.8rem;line-height:1.15;font-weight:700;color:var(--white);margin-bottom:1.2rem}
+h2.section-title em{color:var(--primary);font-style:italic}
+.section-sub{font-size:1.05rem;color:var(--muted2);max-width:600px;line-height:1.8;margin-bottom:3rem}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-visual{position:relative}
+.about-card{background:var(--surface);border:1px solid rgba(0,217,255,0.15);border-radius:8px;padding:2.5rem;margin-bottom:1.2rem;transition:all 0.3s;backdrop-filter:blur(10px)}
+.about-card:hover{border-color:rgba(0,217,255,0.35);background:rgba(26,47,69,0.8);transform:translateY(-5px);box-shadow:0 8px 32px rgba(0,217,255,0.1)}
+.about-card h4{font-family:var(--font-display);font-size:1.15rem;color:var(--primary);margin-bottom:0.5rem}
+.about-card p{font-size:0.92rem;color:var(--muted2);line-height:1.7}
+
+/* SERVICES */
+.services-bg{background:var(--ink2)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;margin-top:3rem}
+.service-card{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:2rem;transition:all 0.3s;cursor:default;position:relative;overflow:hidden;backdrop-filter:blur(10px)}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--primary);transform:scaleX(0);transition:transform 0.3s;transform-origin:left}
+.service-card:hover{border-color:rgba(0,217,255,0.25);transform:translateY(-8px);box-shadow:0 12px 40px rgba(0,217,255,0.1)}
+.service-card:hover::before{transform:scaleX(1)}
+.service-icon{width:44px;height:44px;background:rgba(0,217,255,0.1);border-radius:4px;display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;font-size:1.3rem;transition:all 0.3s}
+.service-card:hover .service-icon{background:rgba(0,217,255,0.2);transform:scale(1.1)}
+.service-card h3{font-family:var(--font-display);font-size:1.1rem;color:var(--white);margin-bottom:0.6rem}
+.service-card p{font-size:0.88rem;color:var(--muted);line-height:1.7}
+.service-features{margin-top:1rem;list-style:none}
+.service-features li{font-size:0.82rem;color:var(--muted2);padding:0.25rem 0;padding-left:1rem;position:relative}
+.service-features li::before{content:'→';position:absolute;left:0;color:var(--primary);font-size:0.75rem}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;margin-top:3rem}
+.why-item{padding:1.8rem;border:1px solid rgba(255,255,255,0.06);border-radius:8px;background:var(--surface);transition:all 0.3s;backdrop-filter:blur(10px)}
+.why-item:hover{border-color:rgba(0,217,255,0.25);background:rgba(26,47,69,0.8);transform:translateY(-5px)}
+.why-num{font-family:var(--font-display);font-size:2.2rem;font-weight:900;color:rgba(0,217,255,0.25);line-height:1;margin-bottom:0.5rem}
+.why-item h4{font-size:1rem;color:var(--white);margin-bottom:0.4rem;font-weight:500}
+.why-item p{font-size:0.84rem;color:var(--muted);line-height:1.65}
+
+/* STATS */
+.stats-bg{background:linear-gradient(135deg,var(--ink2) 0%,var(--ink3) 100%);border-top:1px solid rgba(0,217,255,0.1);border-bottom:1px solid rgba(0,217,255,0.1)}
+.stats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;text-align:center}
+.stat-item{padding:2rem 1rem;transition:all 0.3s}
+.stat-item:hover{transform:scale(1.05)}
+.stat-num{font-family:var(--font-display);font-size:3rem;font-weight:900;color:var(--primary);line-height:1}
+.stat-suffix{font-size:1.5rem;color:var(--primary-light)}
+.stat-label{font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted2);margin-top:0.5rem}
+
+/* PROCESS */
+.process-steps{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:3rem;position:relative}
+.process-steps::before{content:'';position:absolute;top:28px;left:8%;right:8%;height:1px;background:linear-gradient(90deg,transparent,var(--primary),transparent);z-index:0}
+.process-step{text-align:center;padding:1rem;position:relative;z-index:1;transition:all 0.3s}
+.process-step:hover{transform:translateY(-5px)}
+.step-num{width:56px;height:56px;border-radius:50%;background:var(--surface);border:1px solid var(--primary);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--font-display);font-size:1.2rem;color:var(--primary);font-weight:700;transition:all 0.3s;box-shadow:0 0 0 rgba(0,217,255,0.2)}
+.process-step:hover .step-num{box-shadow:0 0 20px rgba(0,217,255,0.3);background:rgba(0,217,255,0.1)}
+.process-step h4{font-size:0.88rem;color:var(--white);margin-bottom:0.4rem;font-weight:500}
+.process-step p{font-size:0.78rem;color:var(--muted);line-height:1.6}
+
+/* CASE STUDIES */
+.cases-bg{background:var(--ink2)}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem}
+.case-card{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:8px;overflow:hidden;transition:all 0.3s;backdrop-filter:blur(10px)}
+.case-card:hover{border-color:rgba(0,217,255,0.25);transform:translateY(-8px);box-shadow:0 12px 40px rgba(0,217,255,0.1)}
+.case-header{background:linear-gradient(135deg,rgba(0,217,255,0.15),rgba(0,102,255,0.1));padding:1.8rem;border-bottom:1px solid rgba(255,255,255,0.06)}
+.case-header .tag{font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--primary);margin-bottom:0.5rem}
+.case-header h3{font-family:var(--font-display);font-size:1.2rem;color:var(--white)}
+.case-body{padding:1.8rem}
+.case-metric{display:inline-flex;flex-direction:column;align-items:center;background:rgba(0,217,255,0.08);border:1px solid rgba(0,217,255,0.15);border-radius:4px;padding:0.6rem 1rem;margin:0 0.4rem 0.4rem 0;transition:all 0.3s}
+.case-metric:hover{background:rgba(0,217,255,0.15);border-color:rgba(0,217,255,0.35)}
+.case-metric strong{font-family:var(--font-display);font-size:1.4rem;color:var(--primary)}
+.case-metric span{font-size:0.68rem;color:var(--muted2);text-transform:uppercase;letter-spacing:0.08em}
+.case-body p{font-size:0.88rem;color:var(--muted);margin-top:1rem;line-height:1.7}
+.case-quote{margin-top:1rem;padding:1rem;border-left:2px solid var(--primary);font-size:0.85rem;color:var(--muted2);font-style:italic}
+.case-quote cite{display:block;margin-top:0.4rem;font-style:normal;font-size:0.78rem;color:var(--primary)}
+
+/* TESTIMONIALS */
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:3rem}
+.testimonial{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:1.8rem;transition:all 0.3s;backdrop-filter:blur(10px)}
+.testimonial:hover{border-color:rgba(0,217,255,0.25);transform:translateY(-5px);box-shadow:0 8px 32px rgba(0,217,255,0.1)}
+.stars{color:var(--primary);letter-spacing:2px;font-size:0.9rem;margin-bottom:0.8rem}
+.testimonial p{font-size:0.9rem;color:var(--muted2);line-height:1.75;font-style:italic;margin-bottom:1.2rem}
+.testimonial-author{display:flex;align-items:center;gap:0.8rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:rgba(0,217,255,0.15);border:1px solid rgba(0,217,255,0.3);display:flex;align-items:center;justify-content:center;font-size:0.78rem;font-weight:500;color:var(--primary);transition:all 0.3s}
+.testimonial:hover .avatar{background:rgba(0,217,255,0.25);box-shadow:0 0 15px rgba(0,217,255,0.2)}
+.author-info strong{display:block;font-size:0.88rem;color:var(--white);font-weight:500}
+.author-info span{font-size:0.78rem;color:var(--muted)}
+
+/* INDUSTRIES */
+.industries-bg{background:var(--ink2)}
+.industries-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
+.industry-item{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:1.8rem;text-align:center;transition:all 0.3s;backdrop-filter:blur(10px)}
+.industry-item:hover{border-color:rgba(0,217,255,0.3);background:var(--surface2);transform:translateY(-5px);box-shadow:0 8px 32px rgba(0,217,255,0.1)}
+.industry-icon{font-size:2rem;margin-bottom:0.8rem;transition:all 0.3s}
+.industry-item:hover .industry-icon{transform:scale(1.2) rotate(5deg)}
+.industry-item h4{font-size:0.95rem;color:var(--white);margin-bottom:0.4rem;font-weight:500}
+.industry-item p{font-size:0.8rem;color:var(--muted);line-height:1.6}
+
+/* BLOG */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:3rem}
+.blog-card{background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:8px;overflow:hidden;transition:all 0.3s;backdrop-filter:blur(10px)}
+.blog-card:hover{transform:translateY(-8px);border-color:rgba(0,217,255,0.2);box-shadow:0 12px 40px rgba(0,217,255,0.1)}
+.blog-tag{font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--primary);padding:1.2rem 1.4rem 0}
+.blog-card h3{font-family:var(--font-display);font-size:1rem;color:var(--white);padding:0.5rem 1.4rem;line-height:1.4}
+.blog-card p{font-size:0.82rem;color:var(--muted);padding:0.3rem 1.4rem 1.4rem;line-height:1.7}
+
+/* FAQ */
+.faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;margin-top:3rem}
+.faq-item{border-bottom:1px solid rgba(255,255,255,0.07);padding-bottom:1.5rem;margin-bottom:0.5rem;transition:all 0.3s}
+.faq-item:hover{border-bottom-color:rgba(0,217,255,0.2)}
+.faq-item h4{font-size:0.95rem;color:var(--white);margin-bottom:0.5rem;font-weight:500;cursor:pointer}
+.faq-item p{font-size:0.86rem;color:var(--muted);line-height:1.7}
+
+/* CTA BAND */
+.cta-band{background:linear-gradient(135deg,rgba(0,217,255,0.15) 0%,rgba(0,102,255,0.12) 100%);border-top:1px solid rgba(0,217,255,0.2);border-bottom:1px solid rgba(0,217,255,0.2);text-align:center;padding:5rem 4rem;transition:all 0.3s}
+.cta-band:hover{background:linear-gradient(135deg,rgba(0,217,255,0.2) 0%,rgba(0,102,255,0.15) 100%)}
+.cta-band h2{font-family:var(--font-display);font-size:2.8rem;color:var(--white);margin-bottom:1rem}
+.cta-band p{color:var(--muted2);max-width:520px;margin:0 auto 2rem;font-size:1rem}
+.cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.contact-info h3{font-family:var(--font-display);font-size:1.6rem;color:var(--white);margin-bottom:0.8rem}
+.contact-info p{color:var(--muted2);font-size:0.95rem;line-height:1.8;margin-bottom:2rem}
+.contact-channel{display:flex;align-items:center;gap:1rem;padding:1rem;background:var(--surface);border:1px solid rgba(255,255,255,0.06);border-radius:6px;margin-bottom:0.8rem;text-decoration:none;transition:all 0.3s;backdrop-filter:blur(10px)}
+.contact-channel:hover{border-color:rgba(0,217,255,0.3);background:rgba(26,47,69,0.8);transform:translateX(5px)}
+.channel-icon{width:38px;height:38px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:all 0.3s}
+.channel-icon.wa{background:rgba(37,211,102,0.15)}
+.channel-icon.tg{background:rgba(0,136,204,0.15)}
+.channel-icon.tt{background:rgba(255,0,80,0.1)}
+.contact-channel:hover .channel-icon{transform:scale(1.1)}
+.channel-label strong{display:block;font-size:0.9rem;color:var(--white);font-weight:500}
+.channel-label span{font-size:0.8rem;color:var(--muted)}
+.contact-form{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:2.5rem;backdrop-filter:blur(10px)}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted2);margin-bottom:0.4rem}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:0.75rem 1rem;color:var(--white);font-family:var(--font-body);font-size:0.9rem;outline:none;transition:all 0.3s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--primary);background:rgba(0,217,255,0.05);box-shadow:0 0 15px rgba(0,217,255,0.1)}
+.form-group select option{background:var(--ink2)}
+.form-group textarea{resize:vertical;min-height:100px}
+
+/* FOOTER */
+footer{background:var(--ink2);border-top:1px solid rgba(0,217,255,0.1);padding:4rem 4rem 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand .logo{font-size:1.8rem;display:block;margin-bottom:0.8rem;transition:all 0.3s}
+.footer-brand .logo:hover{text-shadow:0 0 20px rgba(0,217,255,0.4)}
+.footer-brand p{font-size:0.85rem;color:var(--muted);line-height:1.8;max-width:280px}
+footer h5{font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--primary);margin-bottom:1rem}
+footer ul{list-style:none}
+footer ul li{margin-bottom:0.4rem}
+footer ul li a{color:var(--muted);font-size:0.85rem;text-decoration:none;transition:all 0.3s}
+footer ul li a:hover{color:var(--primary);padding-left:5px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;font-size:0.8rem;color:var(--muted)}
+.social-links{display:flex;gap:1rem}
+.social-link{color:var(--muted);text-decoration:none;transition:all 0.3s;width:35px;height:35px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(0,217,255,0.2);border-radius:50%;background:rgba(0,217,255,0.05)}
+.social-link:hover{color:var(--primary);border-color:var(--primary);background:rgba(0,217,255,0.1);transform:scale(1.1)}
+
+/* TAGLINE GRID */
+.tagline-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.tagline-option{background:var(--surface);border:1px solid rgba(0,217,255,0.15);border-radius:6px;padding:1.2rem;font-size:0.9rem;color:var(--white);font-style:italic;transition:all 0.3s;backdrop-filter:blur(10px)}
+.tagline-option:hover{border-color:rgba(0,217,255,0.35);background:rgba(26,47,69,0.8);transform:translateY(-3px)}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%{box-shadow:0 0 5px rgba(0,217,255,0.3)}50%{box-shadow:0 0 20px rgba(0,217,255,0.5)}100%{box-shadow:0 0 5px rgba(0,217,255,0.3)}}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:1200px){
+  nav{padding:1rem 2rem}
+  section{padding:5rem 2rem}
+  .hero-content{padding:0 2rem}
+  h2.section-title{font-size:2.4rem}
+  .hero h1{font-size:3.6rem}
+  .stats-grid{grid-template-columns:repeat(4,1fr)}
+  .process-steps{grid-template-columns:repeat(4,1fr)}
+  .industries-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  .mobile-menu-toggle{display:block}
+  section{padding:4rem 1.5rem}
+  .hero-content{padding:0 1.5rem}
+  .hero-trust{padding:1.5rem}
+  h2.section-title{font-size:2rem}
+  .hero h1{font-size:2.6rem}
+  .about-grid,.contact-grid,.footer-grid,.case-grid,.faq-cols{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(3,1fr)}
+  .process-steps{grid-template-columns:repeat(3,1fr)}
+  .industries-grid{grid-template-columns:repeat(2,1fr)}
+  .process-steps::before{display:none}
+  .tagline-grid{grid-template-columns:1fr}
+}
+
+@media(max-width:768px){
+  nav{padding:0.8rem 1rem}
+  .logo{font-size:1.3rem}
+  .nav-cta{padding:0.45rem 1rem;font-size:0.75rem}
+  section{padding:3rem 1rem}
+  .hero{height:auto;min-height:600px}
+  .hero-content{padding:0 1rem;max-width:100%}
+  .hero h1{font-size:2.2rem;margin-bottom:1rem}
+  .hero p{font-size:1rem;margin-bottom:1.5rem}
+  .hero-ctas{flex-direction:column}
+  .btn-primary,.btn-outline{width:100%;text-align:center}
+  .hero-trust{flex-direction:column;gap:1.5rem;padding:1.5rem 1rem}
+  h2.section-title{font-size:1.8rem;margin-bottom:0.8rem}
+  .section-sub{font-size:0.95rem}
+  .services-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .process-steps{grid-template-columns:repeat(2,1fr)}
+  .industries-grid{grid-template-columns:1fr}
+  .case-grid{grid-template-columns:1fr}
+  .testimonial-grid{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .faq-cols{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr;gap:2rem}
+  .footer-bottom{flex-direction:column;gap:1rem;text-align:center}
+  .cta-band{padding:3rem 1rem}
+  .cta-band h2{font-size:1.8rem}
+  .cta-buttons{flex-direction:column}
+  .cta-buttons a{width:100%}
+  .contact-grid{gap:2rem}
+}
+
+@media(max-width:480px){
+  nav{padding:0.6rem 0.8rem}
+  .logo{font-size:1.1rem}
+  .nav-cta{padding:0.4rem 0.8rem;font-size:0.7rem}
+  section{padding:2rem 0.8rem}
+  .hero h1{font-size:1.8rem}
+  .hero p{font-size:0.95rem}
+  .hero-eyebrow{font-size:0.65rem}
+  h2.section-title{font-size:1.5rem}
+  .section-label{font-size:0.65rem}
+  .section-sub{font-size:0.9rem}
+  .stat-num{font-size:2rem}
+  .stat-label{font-size:0.7rem}
+  .stats-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:1fr}
+  .step-num{width:48px;height:48px;font-size:1rem}
+  .process-step h4{font-size:0.8rem}
+  .process-step p{font-size:0.7rem}
+  .service-card{padding:1.5rem}
+  .about-card{padding:1.5rem}
+  .cta-band{padding:2rem 0.8rem}
+  .cta-band h2{font-size:1.4rem;margin-bottom:0.8rem}
+  .cta-band p{font-size:0.9rem;margin-bottom:1.5rem}
+  .contact-form{padding:1.5rem}
+  .form-group{margin-bottom:1rem}
+  .footer-grid{gap:1.5rem}
+  .footer-brand p{font-size:0.8rem}
+  footer h5{font-size:0.65rem}
+  footer ul li a{font-size:0.8rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="#" class="logo">Belli<span>mond</span></a>
+  <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">☰</button>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#cases">Work</a></li>
+    <li><a href="#blog">Insights</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get Started</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="shaderCanvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Welcome to Bellimond</p>
+    <h1>Build <em>Bold.</em> Grow <em>Global.</em></h1>
+    <p>We help ambitious entrepreneurs, startups, and SMEs build powerful brands, execute winning strategies, and scale revenue. 500+ businesses have grown an average of 340% with our support.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">Book Free Consultation</a>
+      <a href="#cases" class="btn-outline">See Client Results</a>
+    </div>
+  </div>
+  <div class="hero-trust">
+    <div class="trust-item">
+      <div class="trust-num">500+</div>
+      <div class="trust-label">Clients Served</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">850+</div>
+      <div class="trust-label">Projects Delivered</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">340%</div>
+      <div class="trust-label">Avg Revenue Growth</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="section-label">About Bellimond</p>
+  <h2 class="section-title">We're Not Your <em>Typical Agency</em></h2>
+  <p class="section-sub">Most agencies sell services. We sell outcomes. Every engagement starts with your business goals—not our service menu—and we work backward to determine the right combination of tools and tactics.</p>
+  <div class="about-grid">
+    <div class="about-visual">
+      <div class="about-card">
+        <h4>Our Approach</h4>
+        <p>We combine enterprise-grade strategy, world-class creative, and technology-enabled execution to deliver results that matter. No fluff. No vanity metrics. Just real, measurable business growth.</p>
+      </div>
+      <div class="about-card">
+        <h4>Who We Serve</h4>
+        <p>Entrepreneurs, startups, and small-to-medium businesses across all major industries. Whether you're pre-revenue or scaling past ₦100M annually, we have solutions calibrated for your stage.</p>
+      </div>
+      <div class="about-card">
+        <h4>Our Promise</h4>
+        <p>We will always put your growth before our convenience. Every recommendation, every deliverable, and every conversation will be guided by a genuine commitment to your business success.</p>
+      </div>
+    </div>
+    <div>
+      <div class="about-card">
+        <h4>Why Choose Bellimond?</h4>
+        <p>We bring deep expertise in strategy, branding, digital marketing, and technology. Our team has worked with 500+ businesses across Nigeria and Africa, and we understand the unique challenges and opportunities of emerging markets.</p>
+      </div>
+      <div class="about-card">
+        <h4>Our Track Record</h4>
+        <p>Our clients have achieved an average revenue growth of 340%. We've generated over 50,000 qualified leads for our clients, managed over ₦500M in ad spend, and built brands that compete globally.</p>
+      </div>
+      <div class="about-card">
+        <h4>Long-Term Partnership</h4>
+        <p>We don't do one-off projects. We invest in understanding your business deeply and grow with you. Many of our clients have been with us for 2+ years, expanding their engagement as they experience results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-bg" id="services">
+  <p class="section-label">What We Offer</p>
+  <h2 class="section-title">Services Built for <em>Real Growth</em></h2>
+  <p class="section-sub">We combine strategy, creativity, and technology to deliver services that drive measurable business results.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Branding service">🎨</div>
+      <h3>Brand Identity &amp; Strategy</h3>
+      <p>Build a brand that stands out, resonates with your ideal customers, and commands premium pricing. We handle everything from positioning and naming to visual identity and brand guidelines.</p>
+      <ul class="service-features">
+        <li>Brand Strategy &amp; Positioning</li>
+        <li>Logo &amp; Visual Identity Design</li>
+        <li>Brand Guidelines &amp; Voice</li>
+        <li>Pitch Deck Design</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Digital marketing service">📱</div>
+      <h3>Digital Marketing &amp; Growth</h3>
+      <p>Drive qualified traffic, leads, and sales through paid advertising, content marketing, and conversion optimization. We manage campaigns across Facebook, Instagram, TikTok, Google, and more.</p>
+      <ul class="service-features">
+        <li>Paid Advertising (Meta, Google, TikTok)</li>
+        <li>Content Marketing &amp; SEO</li>
+        <li>Email Marketing &amp; Automation</li>
+        <li>Conversion Rate Optimization</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Web development service">💻</div>
+      <h3>Web Development &amp; E-commerce</h3>
+      <p>Build high-converting websites and e-commerce stores that look premium, load fast, and drive sales. From Shopify stores to custom WordPress sites, we build for results.</p>
+      <ul class="service-features">
+        <li>Website Design &amp; Development</li>
+        <li>E-commerce Store Setup</li>
+        <li>Landing Page Optimization</li>
+        <li>Site Speed &amp; Performance</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Business consulting service">📊</div>
+      <h3>Business Consulting &amp; Strategy</h3>
+      <p>Get clarity on your business model, revenue streams, and growth levers. We work with founders and executives to identify opportunities and build scalable systems.</p>
+      <ul class="service-features">
+        <li>Business Model Analysis</li>
+        <li>Revenue Stream Optimization</li>
+        <li>Growth Strategy &amp; Planning</li>
+        <li>Fractional Marketing Director</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Lead generation service">🎯</div>
+      <h3>Lead Generation &amp; Sales</h3>
+      <p>Build full-funnel lead generation systems that fill your sales pipeline with qualified prospects. We combine landing pages, ad funnels, CRM automation, and sales enablement.</p>
+      <ul class="service-features">
+        <li>Lead Funnel Design</li>
+        <li>Landing Page Development</li>
+        <li>CRM &amp; Automation Setup</li>
+        <li>Sales Enablement</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-icon" role="img" aria-label="Content creation service">✍️</div>
+      <h3>Content Creation &amp; Copywriting</h3>
+      <p>High-converting copy and content that sells. From website copy to social media captions to email sequences, we write content that resonates and converts.</p>
+      <ul class="service-features">
+        <li>Website &amp; Sales Page Copy</li>
+        <li>Social Media Content</li>
+        <li>Email Sequences</li>
+        <li>Blog Articles &amp; Guides</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <p class="section-label">Why Bellimond</p>
+  <h2 class="section-title">10 Reasons to Partner <em>With Us</em></h2>
+  <p class="section-sub">What sets us apart from every other agency and consultant out there.</p>
+  <div class="why-grid">
+    <div class="why-item"><div class="why-num">01</div><h4>Results-Driven</h4><p>We measure everything. Every campaign, every project, every recommendation is tied to a specific business outcome—revenue, leads, conversions, or growth.</p></div>
+    <div class="why-item"><div class="why-num">02</div><h4>Deep Market Knowledge</h4><p>We understand the African market—consumer behavior, payment systems, media consumption, and the unique challenges of doing business here.</p></div>
+    <div class="why-item"><div class="why-num">03</div><h4>Full-Service Capability</h4><p>We don't hand you off to partners. From strategy to execution to optimization, we handle everything in-house with a unified team.</p></div>
+    <div class="why-item"><div class="why-num">04</div><h4>Transparent Communication</h4><p>No jargon. No hidden fees. We explain what we're doing, why we're doing it, and what results you should expect. You get weekly updates and direct access to your team.</p></div>
+    <div class="why-item"><div class="why-num">05</div><h4>Affordable Premium Quality</h4><p>Enterprise-grade strategy and creative at a price point that makes sense for African businesses. You don't need a massive budget to work with world-class expertise.</p></div>
+    <div class="why-item"><div class="why-num">06</div><h4>Scalable Solutions</h4><p>Whether you're a solo founder or a 50-person team, we have service packages and engagement models designed for your stage and budget.</p></div>
+    <div class="why-item"><div class="why-num">07</div><h4>Hands-On Execution</h4><p>We don't just recommend. We execute. Our team gets into the details—writing copy, designing ads, building funnels, optimizing campaigns—and we don't stop until results show.</p></div>
+    <div class="why-item"><div class="why-num">08</div><h4>Technology-Enabled</h4><p>We leverage the latest tools, AI, and platforms to give our clients a genuine competitive edge in strategy, execution, and measurement.</p></div>
+    <div class="why-item"><div class="why-num">09</div><h4>Long-Term Partnership</h4><p>We don't do one-off projects. We invest in understanding your business deeply and grow with you.</p></div>
+    <div class="why-item"><div class="why-num">10</div><h4>Proven Track Record</h4><p>500+ clients, 850+ projects, and an average client revenue growth of 340% speak for themselves.</p></div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-bg">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-num">500<span class="stat-suffix">+</span></div>
+      <div class="stat-label">Clients Served</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">850<span class="stat-suffix">+</span></div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">340<span class="stat-suffix">%</span></div>
+      <div class="stat-label">Avg Revenue Growth</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">50K<span class="stat-suffix">+</span></div>
+      <div class="stat-label">Leads Generated</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">₦500M<span class="stat-suffix">+</span></div>
+      <div class="stat-label">Ad Spend Managed</div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="industries-bg" id="industries">
+  <p class="section-label">Industries We Serve</p>
+  <h2 class="section-title">Deep Expertise Across <em>Key Sectors</em></h2>
+  <p class="section-sub">We bring sector-specific insight to every engagement, so our strategies actually fit your market reality.</p>
+  <div class="industries-grid">
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Retail">🛍️</div><h4>Retail</h4><p>Drive foot traffic, loyalty, and omnichannel revenue for retail businesses.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="E-commerce">🛒</div><h4>E-commerce</h4><p>Optimize stores, funnels, and paid traffic for online-first businesses.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Real Estate">🏠</div><h4>Real Estate</h4><p>Generate qualified property leads and build developer brand authority.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Healthcare">🏥</div><h4>Healthcare</h4><p>Patient acquisition, brand trust, and digital presence for health providers.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Education">🎓</div><h4>Education</h4><p>Student enrollment campaigns and institutional brand positioning.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Technology">💻</div><h4>Technology</h4><p>GTM strategy, SaaS marketing, and thought leadership for tech brands.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Professional Services">⚖️</div><h4>Professional Services</h4><p>Authority building, referral systems, and digital presence for consultants.</p></div>
+    <div class="industry-item"><div class="industry-icon" role="img" aria-label="Startups">🚀</div><h4>Startups</h4><p>Launch strategy, brand identity, and rapid growth playbooks for new ventures.</p></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <p class="section-label">How We Work</p>
+  <h2 class="section-title">A Clear Path from <em>Conversation to Growth</em></h2>
+  <p class="section-sub">Our six-phase methodology ensures nothing falls through the cracks and every project moves with purpose.</p>
+  <div class="process-steps">
+    <div class="process-step">
+      <div class="step-num">01</div>
+      <h4>Discovery</h4>
+      <p>Deep-dive into your business, goals, market, and competition. We listen before we speak.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">02</div>
+      <h4>Strategy</h4>
+      <p>Build a tailored roadmap with clear milestones, KPIs, and resource allocation.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">03</div>
+      <h4>Planning</h4>
+      <p>Detailed project plan, team assignment, and timeline confirmation before execution begins.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">04</div>
+      <h4>Execution</h4>
+      <p>Flawless delivery of agreed deliverables with regular progress updates and approvals.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">05</div>
+      <h4>Optimization</h4>
+      <p>Analyze results, A/B test, refine messaging, and improve performance continuously.</p>
+    </div>
+    <div class="process-step">
+      <div class="step-num">06</div>
+      <h4>Growth</h4>
+      <p>Scale what works. Identify new opportunities. Build on momentum for compound returns.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MID-PAGE CTA -->
+<div class="cta-band">
+  <h2>Ready to Build Something <em style="color:var(--primary);font-style:italic">Exceptional?</em></h2>
+  <p>Join 500+ businesses that chose Bellimond as their growth partner. Your first strategy consultation is on us.</p>
+  <div class="cta-buttons">
+    <a href="#contact" class="btn-primary">Book Free Consultation</a>
+    <a href="#cases" class="btn-outline">See Client Results</a>
+  </div>
+</div>
+
+<!-- CASE STUDIES -->
+<section class="cases-bg" id="cases">
+  <p class="section-label">Client Work</p>
+  <h2 class="section-title">Real Businesses, <em>Real Results</em></h2>
+  <p class="section-sub">These are not projections. These are the outcomes we've helped clients achieve through focused strategy and execution.</p>
+  <div class="case-grid">
+    <div class="case-card">
+      <div class="case-header">
+        <p class="tag">E-commerce · Digital Marketing</p>
+        <h3>Lagos Fashion Brand Triples Online Revenue in 4 Months</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <div class="case-metric"><strong>312%</strong><span>Revenue Growth</span></div>
+          <div class="case-metric"><strong>5.8×</strong><span>ROAS</span></div>
+          <div class="case-metric"><strong>18k</strong><span>New Customers</span></div>
+        </div>
+        <p>A Lagos-based fashion brand with strong offline presence had virtually no digital footprint. Bellimond redesigned their Shopify store, launched targeted Meta and Google campaigns, and implemented email automation. Within 16 weeks, monthly online revenue grew from ₦1.2M to ₦4.9M.</p>
+        <blockquote class="case-quote">"We'd been told social ads don't work in Nigeria. Bellimond proved that wrong with data, creativity, and relentless optimization."
+          <cite>— Chiamaka N., Founder, StylePod Lagos</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-header">
+        <p class="tag">Real Estate · Lead Generation</p>
+        <h3>Real Estate Developer Generates 840 Qualified Leads in 60 Days</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <div class="case-metric"><strong>840</strong><span>Qualified Leads</span></div>
+          <div class="case-metric"><strong>67%</strong><span>Cost-per-Lead Drop</span></div>
+          <div class="case-metric"><strong>₦48M</strong><span>Pipeline Value</span></div>
+        </div>
+        <p>A real estate company in Abuja was relying entirely on referrals. Bellimond built a full-funnel lead generation system: landing pages, Facebook ad funnels, WhatsApp automation, and a CRM pipeline. In 60 days, their sales team had more leads than they could handle.</p>
+        <blockquote class="case-quote">"The quality of inbound leads improved dramatically. Our conversion rate went from 4% to 11% in two months."
+          <cite>— Emeka O., Sales Director, PrimeBuilds Group</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-header">
+        <p class="tag">Startups · Branding &amp; Strategy</p>
+        <h3>FinTech Startup Closes $500K Seed Round After Brand Overhaul</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <div class="case-metric"><strong>$500K</strong><span>Seed Raised</span></div>
+          <div class="case-metric"><strong>4×</strong><span>Investor Meetings</span></div>
+          <div class="case-metric"><strong>220%</strong><span>App Downloads</span></div>
+        </div>
+        <p>A FinTech founder had a strong product but a weak brand that failed to inspire investor confidence. Bellimond rebuilt their visual identity, rewrote their pitch deck narrative, and created an investor-grade digital presence. Within three months, they closed their seed round.</p>
+        <blockquote class="case-quote">"Investors told me our brand communicated serious intent. Bellimond turned our vision into something people could believe in."
+          <cite>— Tunde A., CEO, PocketVault</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-header">
+        <p class="tag">Healthcare · Digital Transformation</p>
+        <h3>Private Hospital Grows Patient Bookings by 185% Through Digital</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <div class="case-metric"><strong>185%</strong><span>More Bookings</span></div>
+          <div class="case-metric"><strong>4.9★</strong><span>Google Rating</span></div>
+          <div class="case-metric"><strong>73%</strong><span>Repeat Patients</span></div>
+        </div>
+        <p>A private hospital in Port Harcourt wanted to expand beyond walk-ins. Bellimond implemented online booking, a Google reputation management strategy, WhatsApp appointment reminders, and a content marketing program around patient education. Bookings nearly tripled in six months.</p>
+        <blockquote class="case-quote">"We went from zero digital presence to being the most reviewed hospital in our area. Bellimond made it practical and affordable."
+          <cite>— Dr. Blessing I., CEO, LifePoint Medical Centre</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="case-card">
+      <div class="case-header">
+        <p class="tag">Education · Social Media &amp; Content</p>
+        <h3>Online Coaching Business Scales from ₦500K to ₦4.2M Monthly Revenue</h3>
+      </div>
+      <div class="case-body">
+        <div>
+          <div class="case-metric"><strong>740%</strong><span>Revenue Growth</span></div>
+          <div class="case-metric"><strong>85K</strong><span>New Followers</span></div>
+          <div class="case-metric"><strong>₦3.7M</strong><span>Monthly Profit</span></div>
+        </div>
+        <p>An online skills coach was earning ₦500K monthly but had plateaued. Bellimond redesigned their content strategy, launched a TikTok-led organic funnel, built a course platform, and created automated sales sequences. Monthly revenue hit ₦4.2M within five months.</p>
+        <blockquote class="case-quote">"I never believed organic content could do that kind of numbers. Bellimond understood the algorithm, the audience, and the offer better than I did."
+          <cite>— Adaeze K., Founder, SkillUp Africa</cite>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <p class="section-label">Client Voices</p>
+  <h2 class="section-title">What Our Clients Say About <em>Working With Us</em></h2>
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"Bellimond didn't just redesign our brand—they completely changed how we think about marketing. Every deliverable was premium and on-time. Our revenue grew 200% in the first quarter after launch."</p>
+      <div class="testimonial-author">
+        <div class="avatar">OK</div>
+        <div class="author-info">
+          <strong>Oluwaseun Kalu</strong>
+          <span>CEO, BrightWave Logistics</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"Working with Bellimond on our social media strategy was transformative. We went from 2,000 to 47,000 followers in three months, and more importantly, those followers actually buy."</p>
+      <div class="testimonial-author">
+        <div class="avatar">NB</div>
+        <div class="author-info">
+          <strong>Ngozi Badmus</strong>
+          <span>Marketing Director, FreshMart Nigeria</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"The website they built for us outperforms everything we've had before. Load speed, design, conversions—everything is exactly where it needs to be. Our bounce rate dropped by 58%."</p>
+      <div class="testimonial-author">
+        <div class="avatar">DJ</div>
+        <div class="author-info">
+          <strong>David James</strong>
+          <span>Founder, TechHaven Solutions</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"Their business consulting team identified three revenue streams we were completely ignoring. Within six weeks of implementing their recommendations, we added ₦800K in monthly revenue."</p>
+      <div class="testimonial-author">
+        <div class="avatar">AO</div>
+        <div class="author-info">
+          <strong>Aisha Okonkwo</strong>
+          <span>Owner, Prime Events Abuja</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"Bellimond's lead generation system filled our sales pipeline in ways we never thought possible for a business our size. The ROI on their services has been extraordinary."</p>
+      <div class="testimonial-author">
+        <div class="avatar">CM</div>
+        <div class="author-info">
+          <strong>Chidi Madu</strong>
+          <span>Sales Director, Crown Properties</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"I was skeptical about investing in branding at my startup stage. Bellimond changed my mind completely. The brand they built for me looks like it's worth ten times what I paid."</p>
+      <div class="testimonial-author">
+        <div class="avatar">FE</div>
+        <div class="author-info">
+          <strong>Funke Eze</strong>
+          <span>Founder, GlowUp Skincare</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"The digital transformation project they led for our company saved us over 30 hours of manual work per week and gave our customers a much better experience. Worth every naira."</p>
+      <div class="testimonial-author">
+        <div class="avatar">IO</div>
+        <div class="author-info">
+          <strong>Ibrahim Ogundele</strong>
+          <span>COO, NovaTech Manufacturing</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"The content strategy they built for our consultancy positioned me as a genuine thought leader in my industry. I've since been invited to speak at two international conferences."</p>
+      <div class="testimonial-author">
+        <div class="avatar">TA</div>
+        <div class="author-info">
+          <strong>Toyin Abass</strong>
+          <span>Managing Partner, Abass Advisory</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"We launched our e-commerce store with Bellimond's help and did ₦2M in sales in our first month. Their team walked us through every step and was available whenever we needed them."</p>
+      <div class="testimonial-author">
+        <div class="avatar">KN</div>
+        <div class="author-info">
+          <strong>Kemi Nwosu</strong>
+          <span>Co-founder, KidZone Nigeria</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial">
+      <div class="stars" role="img" aria-label="Five star rating">★★★★★</div>
+      <p>"What sets Bellimond apart is that they actually care about your success. They followed up three months after our project ended just to check how things were going. Rare in this industry."</p>
+      <div class="testimonial-author">
+        <div class="avatar">YD</div>
+        <div class="author-info">
+          <strong>Yusuf Dauda</strong>
+          <span>CEO, Dauda Farms &amp; Exports</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="services-bg" id="blog">
+  <p class="section-label">Insights &amp; Resources</p>
+  <h2 class="section-title">Knowledge That Helps Your <em>Business Win</em></h2>
+  <p class="section-sub">Practical, no-fluff content written by practitioners who've done the work in real markets.</p>
+  <div class="blog-grid">
+    <div class="blog-card">
+      <p class="blog-tag">Marketing</p>
+      <h3>How to Build a High-Converting Sales Funnel for Nigerian Businesses</h3>
+      <p>A step-by-step guide to building funnels that work in the African digital market—from awareness to purchase and repeat buying.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Branding</p>
+      <h3>Why Your Brand Is the Most Important Asset Your Business Will Ever Own</h3>
+      <p>The financial and strategic case for investing in brand identity early—backed by data from 200+ SME case studies.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Social Media</p>
+      <h3>The TikTok Playbook: How to Use Short-Form Video to Grow a Business in 2025</h3>
+      <p>Tested tactics for using TikTok as a lead generation and revenue machine, not just a content platform.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Business Growth</p>
+      <h3>From Plateaued to Profitable: 7 Strategies for Breaking Through Your Revenue Ceiling</h3>
+      <p>When hustle alone isn't enough, these strategic levers help ambitious business owners unlock the next stage of growth.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Technology</p>
+      <h3>AI Tools Every African Business Owner Should Be Using Right Now</h3>
+      <p>A curated guide to AI-powered tools for marketing, operations, customer service, and content creation—many free or low-cost.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Customer Acquisition</p>
+      <h3>The Psychology of Buying: Understanding What Makes Nigerian Consumers Click "Pay Now"</h3>
+      <p>Consumer behavior research combined with real campaign data to reveal the triggers that drive purchase decisions in Nigeria.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Entrepreneurship</p>
+      <h3>From Side Hustle to Serious Business: The Mindset and Systems Shift You Need</h3>
+      <p>The operational, financial, and psychological changes that separate hobby businesses from scalable ventures.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Marketing</p>
+      <h3>Email Marketing Is Not Dead: How to Build a ₦1M Monthly Revenue Channel From Scratch</h3>
+      <p>A practical guide to building, nurturing, and monetizing an email list using tools available to every Nigerian business.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Business Growth</p>
+      <h3>The Profitable Pivot: How to Identify When and How to Evolve Your Business Model</h3>
+      <p>Signs that your current model has ceiling constraints—and a framework for identifying high-upside pivots without losing momentum.</p>
+    </div>
+    <div class="blog-card">
+      <p class="blog-tag">Branding</p>
+      <h3>Global Brand, Local Roots: How Nigerian Businesses Can Compete on the World Stage</h3>
+      <p>How to build a brand that resonates internationally without losing the cultural authenticity that makes you distinctive.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <p class="section-label">Frequently Asked Questions</p>
+  <h2 class="section-title">Every Question Answered <em>Honestly</em></h2>
+  <div class="faq-cols">
+    <div>
+      <div class="faq-item"><h4>What types of businesses does Bellimond work with?</h4><p>We work with entrepreneurs, startups, and small-to-medium businesses across all major industries. Whether you're pre-revenue or scaling past ₦100M annually, we have solutions calibrated for your stage.</p></div>
+      <div class="faq-item"><h4>How long does a typical project take?</h4><p>Brand identity projects typically take 2–4 weeks. Website development runs 3–6 weeks. Marketing campaigns launch within 1–2 weeks. Full transformation engagements run 3–6 months with ongoing support.</p></div>
+      <div class="faq-item"><h4>Do you work with international clients?</h4><p>Yes. While we have deep roots in Nigeria and Africa, we work with clients globally and deliver all services remotely with the same quality standards.</p></div>
+      <div class="faq-item"><h4>What is the minimum budget required to work with Bellimond?</h4><p>We have service packages designed for different budget levels. We recommend a consultation call first so we can direct you to the tier that genuinely fits your goals and resources.</p></div>
+      <div class="faq-item"><h4>Do you offer performance-based pricing?</h4><p>On select engagements—particularly digital marketing and lead generation—we can structure performance incentives alongside a base retainer. Reach out to discuss your specific goals.</p></div>
+      <div class="faq-item"><h4>How do I communicate with my project team?</h4><p>Every client gets a dedicated account manager. Communication happens via WhatsApp, email, or scheduled video calls—your preference. We guarantee 24-hour response times on all business days.</p></div>
+      <div class="faq-item"><h4>Can I hire Bellimond for a one-time project?</h4><p>Absolutely. We offer one-time project engagements for branding, website builds, and campaign launches. Many clients start with a single project and expand into long-term partnerships.</p></div>
+      <div class="faq-item"><h4>Do you provide ongoing support after a project is complete?</h4><p>Yes. All deliverables come with a post-project support window, and we offer optional maintenance and growth retainers for clients who want continued partnership.</p></div>
+      <div class="faq-item"><h4>What makes Bellimond different from a typical digital agency?</h4><p>Most agencies sell services. We sell outcomes. Every engagement starts with your business goals—not our service menu—and we work backward to determine the right combination of tools and tactics.</p></div>
+      <div class="faq-item"><h4>How does billing and payment work?</h4><p>We accept bank transfer, Flutterwave, and Paystack for local clients, and Wise or international transfer for global clients. Typical payment structure is 50% upfront, 50% on completion.</p></div>
+    </div>
+    <div>
+      <div class="faq-item"><h4>Will I own everything created for my project?</h4><p>Yes. Upon full payment, you receive complete ownership of all creative assets, code, and strategy documents produced for your project. No hidden licensing fees.</p></div>
+      <div class="faq-item"><h4>How do you measure the success of a campaign or project?</h4><p>We define KPIs at the start of every engagement—revenue, leads, conversions, reach, or engagement depending on your objective. You receive detailed reporting throughout and at project close.</p></div>
+      <div class="faq-item"><h4>What if I'm not satisfied with the results?</h4><p>We build revision cycles into every project scope. If agreed KPIs are not met within the campaign window, we extend our work at no additional cost until they are. Client satisfaction is non-negotiable.</p></div>
+      <div class="faq-item"><h4>Do you offer branding for personal brands as well as companies?</h4><p>Yes. We work with coaches, consultants, public figures, and professionals who want to build a powerful personal brand that generates opportunities and income.</p></div>
+      <div class="faq-item"><h4>Can Bellimond manage my entire marketing function?</h4><p>Yes. For SMEs that prefer to outsource their marketing, we offer fractional Marketing Director services—providing strategic leadership and full execution without the cost of a full-time hire.</p></div>
+      <div class="faq-item"><h4>What platforms do you advertise on?</h4><p>We manage campaigns on Facebook, Instagram, TikTok, Google, YouTube, LinkedIn, and Twitter/X. Platform selection is always driven by where your ideal customer actually spends time.</p></div>
+      <div class="faq-item"><h4>How quickly can I expect results from digital marketing?</h4><p>Paid campaigns typically show initial data within 7–14 days. Meaningful optimization results emerge by week 4–6. SEO and content marketing are 3–6 month plays with compounding returns.</p></div>
+      <div class="faq-item"><h4>Do you write the content for my website or social media?</h4><p>Yes. Our content team writes all website copy, social media captions, email sequences, and blog articles. You provide context; we deliver polished, brand-aligned, high-converting copy.</p></div>
+      <div class="faq-item"><h4>Can I start with just one service and add more later?</h4><p>Absolutely. Most long-term clients started with a single service—often brand identity or a website—and expanded as they experienced the quality of our work firsthand.</p></div>
+      <div class="faq-item"><h4>How do I get started with Bellimond?</h4><p>The easiest path is to reach out via WhatsApp at +2348133461906 or Telegram @TreasureTim. We'll schedule a free 30-minute strategy consultation to understand your goals and recommend the right engagement.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="vision-bg" id="vision" style="padding:6rem 4rem">
+  <p class="section-label">The Future</p>
+  <h2 class="section-title" style="max-width:640px">Bellimond's Vision for the Next <em>Decade</em></h2>
+  <div class="vision-content">
+    <p>We are living through the most consequential transformation in the history of commerce. Artificial intelligence, mobile-first economies, and global digital connectivity are redrawing the rules of competition—and <strong>the businesses that will thrive are those that move with clarity, speed, and strategic intent.</strong></p>
+    <p>Over the next five to ten years, Bellimond is committed to becoming the defining growth partner for businesses across Africa and the emerging global economy. We will deepen our investment in technology-enabled service delivery, expand our team of world-class strategists and creatives, and develop proprietary tools that give our clients genuine, measurable competitive advantages.</p>
+    <p>We envision a future where <strong>every ambitious Nigerian entrepreneur and African business</strong>—regardless of starting capital or geographic location—has access to the same quality of strategic and creative support previously reserved for well-funded corporations and international brands.</p>
+    <p>We will build the infrastructure for that future. Not through empty promises, but through disciplined execution, relentless client focus, and the daily commitment to doing work that genuinely matters. <strong>Bellimond exists to prove that the best businesses in the world can be built anywhere.</strong></p>
+    <div style="margin-top:2.5rem">
+      <a href="#contact" class="btn-primary">Be Part of This Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND MESSAGING -->
+<section class="brand-messaging" style="padding:5rem 4rem">
+  <p class="section-label">Brand Identity</p>
+  <h2 class="section-title">Our Promise, Positioning &amp; <em>Brand Voice</em></h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-bottom:2.5rem;align-items:start">
+    <div>
+      <div class="about-card" style="margin-bottom:1rem">
+        <h4>Brand Promise</h4>
+        <p>We will always put your growth before our convenience. Every recommendation, every deliverable, and every conversation will be guided by a genuine commitment to your business success.</p>
+      </div>
+      <div class="about-card" style="margin-bottom:1rem">
+        <h4>Unique Value Proposition</h4>
+        <p>Bellimond is the only business growth partner that combines enterprise-grade strategy, world-class creative, and technology-enabled execution for entrepreneurs and SMEs—at a price point that makes sense for the African market.</p>
+      </div>
+      <div class="about-card">
+        <h4>Elevator Pitch</h4>
+        <p>Bellimond is a premium business growth consultancy helping entrepreneurs, startups, and SMEs grow through elite branding, digital marketing, and strategy. We've helped 500+ businesses increase revenue by an average of 340%—and we can do the same for yours.</p>
+      </div>
+    </div>
+    <div>
+      <p class="section-label" style="margin-bottom:1rem">10 Tagline Options</p>
+      <div class="tagline-grid">
+        <div class="tagline-option">"Build Bold. Grow Global."</div>
+        <div class="tagline-option">"Where Ambition Meets Strategy."</div>
+        <div class="tagline-option">"Growth, Engineered."</div>
+        <div class="tagline-option">"Beyond Ordinary. Built to Last."</div>
+        <div class="tagline-option">"Your Vision. Our Expertise."</div>
+        <div class="tagline-option">"Premium Thinking. Proven Results."</div>
+        <div class="tagline-option">"Built for Builders."</div>
+        <div class="tagline-option">"Elevate Everything."</div>
+        <div class="tagline-option">"Scale with Confidence."</div>
+        <div class="tagline-option">"The Partner That Delivers."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="cta-band">
+  <h2>Your Growth Starts With <em style="color:var(--primary);font-style:italic">One Conversation.</em></h2>
+  <p>Book a free 30-minute strategy session. No pressure, no sales pitch—just honest insight into what your business needs to grow.</p>
+  <div class="cta-buttons">
+    <a href="https://wa.me/2348133461906" class="btn-primary" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+    <a href="https://t.me/TreasureTim" class="btn-outline" target="_blank" rel="noopener noreferrer">Message on Telegram</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--ink2)">
+  <p class="section-label">Get In Touch</p>
+  <h2 class="section-title">Let's Talk About Your <em>Growth Goals</em></h2>
+  <p class="section-sub">Whether you have a clear project in mind or just want to explore what's possible, we're ready to listen.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3 style="font-size:2rem;margin-bottom:1.5rem">
+        <span class="logo" style="font-size:2.2rem">Belli<span>mond</span></span>
+      </h3>
+      <p style="font-size:1rem;color:var(--muted2);margin-bottom:3rem">Connect with us on your preferred platform. We respond within 24 hours.</p>
+      <a href="https://wa.me/2348133461906" class="contact-channel" target="_blank" rel="noopener noreferrer">
+        <div class="channel-icon wa">💬</div>
+        <div class="channel-label">
+          <strong>WhatsApp</strong>
+          <span>Fastest response</span>
+        </div>
+      </a>
+      <a href="https://t.me/TreasureTim" class="contact-channel" target="_blank" rel="noopener noreferrer">
+        <div class="channel-icon tg">✈️</div>
+        <div class="channel-label">
+          <strong>Telegram</strong>
+          <span>Direct messaging</span>
+        </div>
+      </a>
+      <a href="https://tiktok.com/@dolphimond" class="contact-channel" target="_blank" rel="noopener noreferrer">
+        <div class="channel-icon tt">🎵</div>
+        <div class="channel-label">
+          <strong>TikTok</strong>
+          <span>Follow for insights</span>
+        </div>
+      </a>
+    </div>
+    <div class="contact-form">
+      <form id="contactForm" onsubmit="handleContactForm(event)">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="businessName">Business Name</label>
+          <input type="text" id="businessName" name="businessName" placeholder="Your business or project name">
+        </div>
+        <div class="form-group">
+          <label for="serviceInterest">Service Interest</label>
+          <select id="serviceInterest" name="serviceInterest" required>
+            <option value="">Select a service...</option>
+            <option>Digital Marketing</option>
+            <option>Social Media Management</option>
+            <option>Branding &amp; Identity Design</option>
+            <option>Business Consulting</option>
+            <option>Website Development</option>
+            <option>E-commerce Solutions</option>
+            <option>Business Growth Strategy</option>
+            <option>Content Creation</option>
+            <option>Digital Transformation</option>
+            <option>Lead Generation</option>
+            <option>Multiple Services / Full Partnership</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Goals</label>
+          <textarea id="message" name="message" placeholder="Briefly describe your business, challenge, or what you want to achieve..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;border:none;font-family:var(--font-body);cursor:pointer">Send Message via WhatsApp →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">Belli<span>mond</span></span>
+      <p>A premium business growth partner helping entrepreneurs, startups, and SMEs build powerful brands and scale revenue through strategy, creativity, and digital execution.</p>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#why">Why Bellimond</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#vision">Our Vision</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Digital Marketing</a></li>
+        <li><a href="#services">Brand Identity</a></li>
+        <li><a href="#services">Web Development</a></li>
+        <li><a href="#services">Business Consulting</a></li>
+        <li><a href="#services">Lead Generation</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="#blog">Blog &amp; Insights</a></li>
+        <li><a href="#cases">Case Studies</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Free Consultation</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bellimond. All rights reserved. Built for builders, dreamers, and doers.</p>
+    <div class="social-links">
+      <a href="https://wa.me/2348133461906" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+      <a href="https://t.me/TreasureTim" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a>
+      <a href="https://tiktok.com/@dolphimond" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TT</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile menu toggle
+const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+if (mobileMenuToggle) {
+  mobileMenuToggle.addEventListener('click', function() {
+    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+    this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false');
+  });
+}
+
+// Contact form handler
+function handleContactForm(event) {
+  event.preventDefault();
+  const fullName = document.getElementById('fullName').value;
+  const email = document.getElementById('email').value;
+  const businessName = document.getElementById('businessName').value;
+  const serviceInterest = document.getElementById('serviceInterest').value;
+  const message = document.getElementById('message').value;
+  
+  const whatsappMessage = `Hi Bellimond,%0A%0AName: ${fullName}%0AEmail: ${email}%0ABusiness: ${businessName}%0AService Interest: ${serviceInterest}%0A%0AMessage: ${message}`;
+  
+  window.open(`https://wa.me/2348133461906?text=${whatsappMessage}`, '_blank');
+}
+
+// WebGL Canvas Background
+const canvas = document.getElementById('shaderCanvas');
+const gl = canvas.getContext('webgl');
+if(gl){
+  const vsrc=`attribute vec2 a_position;void main(){gl_Position=vec4(a_position,0.0,1.0);}`;
+  const fsrc=`precision mediump float;
+  uniform vec2 u_resolution;uniform float u_time;uniform vec2 u_mouse;
+  vec3 palette(float t){
+    vec3 a=vec3(0.5,0.5,0.5),b=vec3(0.5,0.5,0.5),c=vec3(1.0,1.0,1.0),d=vec3(0.263,0.416,0.557);
+    return a+b*cos(6.28318*(c*t+d));
+  }
+  void main(){
+    vec2 uv=gl_FragCoord.xy/u_resolution.xy,uv0=uv;
+    uv=uv*2.0-1.0;uv.x*=u_resolution.x/u_resolution.y;
+    vec3 col=vec3(0.0);
+    for(float i=0.0;i<4.0;i++){
+      uv=fract(uv*1.5)-0.5;
+      float d=length(uv)*exp(-length(uv0));
+      vec3 color=palette(length(uv0)+i*0.4+u_time*0.01);
+      d=sin(d*4.0+u_time)/36.0;
+      d=pow(0.005/d,1.5);
+      vec2 me=u_mouse-uv0;float md=length(me);
+      d*=1.0+sin(md*10.0-u_time*2.0)*0.1;
+      col+=color*d;
+    }
+    float wave=sin(uv0.x*2.0+u_time)*0.01;col+=vec3(wave);
+    vec3 g1=vec3(0.05,0.05,0.15),g2=vec3(0.4,0.1,0.2);
+    vec3 gm=mix(g1,g2,uv0.y+sin(u_time)*0.2);
+    col=mix(col,gm,0.35);
+    gl_FragColor=vec4(col,1.0);
+  }`;
+  function cs(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return s;}
+  const vs=cs(gl.VERTEX_SHADER,vsrc),fs=cs(gl.FRAGMENT_SHADER,fsrc);
+  const prog=gl.createProgram();gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);
+  const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const pLoc=gl.getAttribLocation(prog,'a_position');
+  const rLoc=gl.getUniformLocation(prog,'u_resolution');
+  const tLoc=gl.getUniformLocation(prog,'u_time');
+  const mLoc=gl.getUniformLocation(prog,'u_mouse');
+  let mx=0.5,my=0.5,t0=Date.now();
+  function resize(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;gl.viewport(0,0,canvas.width,canvas.height);}
+  resize();window.addEventListener('resize',resize);
+  window.addEventListener('mousemove',e=>{mx=e.clientX/window.innerWidth;my=1-(e.clientY/window.innerHeight);});
+  (function render(){
+    const t=(Date.now()-t0)*0.001;
+    gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.enableVertexAttribArray(pLoc);
+    gl.vertexAttribPointer(pLoc,2,gl.FLOAT,false,0,0);
+    gl.uniform2f(rLoc,canvas.width,canvas.height);
+    gl.uniform1f(tLoc,t);gl.uniform2f(mLoc,mx,my);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    requestAnimationFrame(render);
+  })();
+}
+</script>
+</body>
+</html>
